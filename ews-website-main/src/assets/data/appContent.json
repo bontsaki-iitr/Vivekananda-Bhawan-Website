@@ -95,7 +95,7 @@
       },
       {
         "name": "Govind Sherwal",
-        "post": "Assistant Supervisor",
+        "post": "Supervisor",
         "imageUrl": "/public/images/assistant-supervisor.jpeg",
         "email": "vivekanandabhawan.office@iitr.ac.in",
         "number": "+91 70552 40600"
@@ -109,27 +109,6 @@
       }
     ],
     "secretaries": [
-      {
-        "name": "Swetank Krishan Sharma",
-        "post": "Bhawan Secretary",
-        "imageUrl": "/public/images/bhawan-secy.jpeg",
-        "email": "swetank_ks@hs.iitr.ac.in",
-        "number": "+91 95481 38829"
-      },
-      {
-        "name": "Mohit Sharma",
-        "post": "Mess Secretary",
-        "imageUrl": "/public/images/mess-secy.jpeg",
-        "email": "mohit_s@ee.iitr.ac.in",
-        "number": "+91 60057 80339"
-      },
-      {
-        "name": "Naman",
-        "post": "Sports Secretary",
-        "imageUrl": "/public/images/sports-secy.jpeg",
-        "email": "naman_k@me.iitr.ac.in",
-        "number": "+91 91310 69944"
-      },
       {
         "name": "Rudra Ranipa",
         "post": "Cultural Secretary",
@@ -150,6 +129,27 @@
         "imageUrl": "/public/images/maintenance-secy.jpeg",
         "email": "vivek_a@ece.iitr.ac.in",
         "number": "+91 93988 07731"
+      },
+      {
+        "name": "Swetank Krishan Sharma",
+        "post": "Bhawan Secretary",
+        "imageUrl": "/public/images/bhawan-secy.jpeg",
+        "email": "swetank_ks@hs.iitr.ac.in",
+        "number": "+91 95481 38829"
+      },
+      {
+        "name": "Mohit Sharma",
+        "post": "Mess Secretary",
+        "imageUrl": "/public/images/mess-secy.jpeg",
+        "email": "mohit_s@ee.iitr.ac.in",
+        "number": "+91 60057 80339"
+      },
+      {
+        "name": "Naman",
+        "post": "Sports Secretary",
+        "imageUrl": "/public/images/sports-secy.jpeg",
+        "email": "naman_k@me.iitr.ac.in",
+        "number": "+91 91310 69944"
       },
       {
         "name": "Bhavik",

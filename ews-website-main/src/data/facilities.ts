@@ -5,6 +5,8 @@ import barberShopImage from "../assets/images/barber.jpeg";
 import canteenimg from "../assets/images/canteen.jpg";
 import messimg from "../assets/images/mess.jpg";
 import visitingImage from "../assets/images/visiting.jpg";
+import gymImage from "../assets/images/gym.jpg";
+import musicRoomImage from "../assets/images/music-room.jpg";
 
 export interface Facility {
   title: string;
@@ -62,7 +64,7 @@ export const facilities: Facility[] = [
       "Table tennis table for a quick game with friends",
       "Open to all residents"
     ],
-    imageUrl: ""
+    imageUrl: gymImage
   },
   {
     title: "Music Room",
@@ -72,7 +74,7 @@ export const facilities: Facility[] = [
       "Room to jam with friends",
       "Useful for preparing for cultural events"
     ],
-    imageUrl: ""
+    imageUrl: musicRoomImage
   },
   {
     title: "Fruit Shop",
