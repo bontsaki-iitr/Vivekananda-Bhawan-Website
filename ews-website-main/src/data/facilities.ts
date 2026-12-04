@@ -20,7 +20,7 @@ export interface Facility {
 export const facilities: Facility[] = [
   {
     title: "Mess",
-    description: "The Bhawan mess serves wholesome, freshly prepared meals to all residents throughout the day. The menu is planned together with the Mess Secretary and Mess Warden, and resident feedback is taken seriously to keep the food varied and of good quality.",
+    description: "The Bhawan mess serves wholesome, freshly prepared meals to all residents throughout the day. The menu is planned together with the Mess Secretary and Mess Warden, and resident feedback is reviewed regularly to maintain variety and quality.",
     highlights: [
       "Air-conditioned dining hall with a TV and music system",
       "Menu revised every week",

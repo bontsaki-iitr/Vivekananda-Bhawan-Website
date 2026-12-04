@@ -4,7 +4,7 @@ import Hero from "../components/Hero";
 import EventsCarousel from "../components/EventsCarousel";
 import { facilities } from "../data/facilities";
 import { routeHref, resolvePublicUrl } from "../routes";
-import visitingImage from "../assets/images/visiting.jpg";
+import entranceImage from "../assets/images/bhawan-entrance.jpg";
 import bhawanImage from "../assets/images/main.jpeg";
 
 const quickLinks = [
@@ -51,7 +51,7 @@ const Home = () => {
           <div>
             <SectionTitle eyebrow="About the Bhawan" title="Welcome to Vivekananda Bhawan" />
             <div className="w-14 h-1 bg-saffron-500 mt-5 mb-6" />
-            <p className="text-base sm:text-lg text-slate-700 leading-relaxed">{about.content}</p>
+            <p className="text-base sm:text-lg text-slate-700 leading-relaxed text-justify hyphens-auto">{about.content}</p>
             <figure className="mt-8 flex gap-4 items-start border-l-4 border-gold-400 bg-white/70 rounded-r-2xl p-5">
               <Quote className="w-6 h-6 shrink-0 text-gold-500" />
               <div>
@@ -65,8 +65,8 @@ const Home = () => {
           <div className="relative">
             <div className="absolute -inset-3 sm:-inset-4 translate-x-3 translate-y-3 sm:translate-x-5 sm:translate-y-5 rounded-3xl bg-saffron-300/40" />
             <img
-              src={visitingImage}
-              alt="Visiting area of Vivekananda Bhawan"
+              src={entranceImage}
+              alt="Main entrance of Vivekananda Bhawan"
               className="relative w-full rounded-3xl shadow-xl object-cover aspect-[16/10]"
             />
           </div>
